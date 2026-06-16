@@ -1,0 +1,207 @@
+{
+  "Google": {
+    "Two Sum": {
+      "Status": "Done",
+      "Attempts": 1,
+      "Revision Count": 0,
+      "Confidence": "High",
+      "Priority": "Medium",
+      "Time Taken (min)": 0,
+      "Last Attempted": "",
+      "Pattern": "",
+      "Notes": ""
+    }
+  },
+  "Google||1. Thirty Days.csv||Two Sum": {
+    "Status": "Done",
+    "Attempts": 1,
+    "Revision Count": 0,
+    "Confidence": "Medium",
+    "Priority": "Medium",
+    "Time Taken (min)": 0,
+    "Last Attempted": "",
+    "Pattern": "",
+    "Notes": ""
+  },
+  "Google||2. Three Months.csv||Two Sum": {
+    "Status": "Done"
+  },
+  "Google||3. Six Months.csv||Two Sum": {
+    "Status": "Done"
+  },
+  "Google||5. All.csv||Two Sum": {
+    "Status": "Done"
+  },
+  "Google||1. Thirty Days.csv||Valid Parentheses": {
+    "Status": "Not Done",
+    "Attempts": 1,
+    "Revision Count": 0,
+    "Confidence": "Medium",
+    "Priority": "Medium",
+    "Time Taken (min)": 0,
+    "Last Attempted": "",
+    "Pattern": "",
+    "Notes": ""
+  },
+  "Google||2. Three Months.csv||Valid Parentheses": {
+    "Status": "Done"
+  },
+  "Google||3. Six Months.csv||Valid Parentheses": {
+    "Status": "Done"
+  },
+  "Google||4. More Than Six Months.csv||Valid Parentheses": {
+    "Status": "Done"
+  },
+  "Google||5. All.csv||Valid Parentheses": {
+    "Status": "Done"
+  },
+  "Goldman Sachs||1. Thirty Days.csv||First Unique Character in a String": {
+    "Status": "Done",
+    "Attempts": 1,
+    "Revision Count": 0,
+    "Confidence": "High",
+    "Priority": "Medium",
+    "Time Taken (min)": 0,
+    "Last Attempted": "",
+    "Pattern": "",
+    "Notes": "did first with hashmap executed but high time complexity so later used normal vector."
+  },
+  "Goldman Sachs||3. Six Months.csv||Consecutive Characters": {
+    "Status": "Done",
+    "Attempts": 1,
+    "Revision Count": 0,
+    "Confidence": "High",
+    "Priority": "Low",
+    "Time Taken (min)": 0,
+    "Last Attempted": "",
+    "Pattern": "",
+    "Notes": ""
+  },
+  "Goldman Sachs||2. Three Months.csv||Consecutive Characters": {
+    "Status": "Done"
+  },
+  "Goldman Sachs||3. Six Months.csv||Move Zeroes": {
+    "Status": "Done",
+    "Attempts": 1,
+    "Revision Count": 0,
+    "Confidence": "Medium",
+    "Priority": "Medium",
+    "Time Taken (min)": 0,
+    "Last Attempted": "",
+    "Pattern": "",
+    "Notes": ""
+  },
+  "Goldman Sachs||5. All.csv||Power of Three": {
+    "Status": "Done",
+    "Attempts": 1,
+    "Revision Count": 0,
+    "Confidence": "Medium",
+    "Priority": "Medium",
+    "Time Taken (min)": 0,
+    "Last Attempted": "",
+    "Pattern": "",
+    "Notes": ""
+  },
+  "Goldman Sachs||3. Six Months.csv||Third Maximum Number": {
+    "Status": "Done",
+    "Attempts": 1,
+    "Revision Count": 0,
+    "Confidence": "Medium",
+    "Priority": "Medium",
+    "Time Taken (min)": 0,
+    "Last Attempted": "",
+    "Pattern": "",
+    "Notes": ""
+  },
+  "Goldman Sachs||3. Six Months.csv||Check if the Sentence Is Pangram": {
+    "Status": "Done",
+    "Attempts": 1,
+    "Revision Count": 0,
+    "Confidence": "Medium",
+    "Priority": "Medium",
+    "Time Taken (min)": 0,
+    "Last Attempted": "",
+    "Pattern": "",
+    "Notes": ""
+  },
+  "Goldman Sachs||2. Three Months.csv||Check if the Sentence Is Pangram": {
+    "Status": "Done"
+  },
+  "Goldman Sachs||5. All.csv||First Unique Character in a String": {
+    "Status": "Done",
+    "Attempts": 1,
+    "Revision Count": 0,
+    "Confidence": "Medium",
+    "Priority": "Medium",
+    "Time Taken (min)": 0,
+    "Last Attempted": "",
+    "Pattern": "",
+    "Notes": ""
+  },
+  "Goldman Sachs||1. Thirty Days.csv||High Five": {
+    "Status": "Done"
+  },
+  "Goldman Sachs||2. Three Months.csv||High Five": {
+    "Status": "Done"
+  },
+  "Goldman Sachs||3. Six Months.csv||High Five": {
+    "Status": "Done"
+  },
+  "Goldman Sachs||4. More Than Six Months.csv||High Five": {
+    "Status": "Done"
+  },
+  "Goldman Sachs||3. Six Months.csv||First Unique Character in a String": {
+    "Status": "Done",
+    "Attempts": 1,
+    "Revision Count": 0,
+    "Confidence": "Medium",
+    "Priority": "Medium",
+    "Time Taken (min)": 0,
+    "Last Attempted": "",
+    "Pattern": "",
+    "Notes": ""
+  },
+  "Goldman Sachs||1. Thirty Days.csv||Robot Return to Origin": {
+    "Status": "Done",
+    "Attempts": 0,
+    "Revision Count": 0,
+    "Confidence": "Low",
+    "Priority": "Medium",
+    "Time Taken (min)": 0,
+    "Last Attempted": "",
+    "Pattern": "",
+    "Notes": ""
+  },
+  "Goldman Sachs||2. Three Months.csv||Robot Return to Origin": {
+    "Status": "Done"
+  },
+  "Goldman Sachs||3. Six Months.csv||Robot Return to Origin": {
+    "Status": "Done"
+  },
+  "Goldman Sachs||4. More Than Six Months.csv||Robot Return to Origin": {
+    "Status": "Done"
+  },
+  "Goldman Sachs||4. More Than Six Months.csv||Reverse String": {
+    "Status": "Done"
+  },
+  "Goldman Sachs||5. All.csv||Reverse String": {
+    "Status": "Done"
+  },
+  "Goldman Sachs||5. All.csv||Count Number of Pairs With Absolute Difference K": {
+    "Status": "Done",
+    "Attempts": 1,
+    "Revision Count": 0,
+    "Confidence": "Medium",
+    "Priority": "Medium",
+    "Time Taken (min)": 0,
+    "Last Attempted": "",
+    "Pattern": "",
+    "Notes": ""
+  },
+  "Goldman Sachs||2. Three Months.csv||First Unique Character in a String": {
+    "Status": "Done"
+  },
+  "Goldman Sachs||4. More Than Six Months.csv||First Unique Character in a String": {
+    "Status": "Done"
+  }
+}
